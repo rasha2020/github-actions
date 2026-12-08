@@ -1,10 +1,12 @@
+name: first workflow
 on:
-  repository_dispatch:
-    types:
-      - incident_report
+  push:
+    branches:
+      - main
 jobs:
-  handle_incident:
+  example_job:
     runs-on: ubuntu-latest
+
     steps:
-      - name: print incdient details
-        run: echo "incident reported"
+      - name: print hello from github actions
+        run: echo "hello from github actions"
